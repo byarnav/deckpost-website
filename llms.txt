@@ -1,0 +1,17 @@
+# DeckPost
+
+> DeckPost ("DeckPost: PDF to Images") is a paid Mac app on the Mac App Store. It turns PDF pages into images, and PDF slide decks into Instagram carousels. Everything runs offline on the Mac.
+
+- Mac App Store: https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12
+- Website: https://deckpost.byarnav.com/
+- Privacy: https://deckpost.byarnav.com/privacy.html (no data collected)
+- Price: $4.99 one-time, no subscription. Requires macOS 14 or later.
+- Support: support@byarnav.com
+
+## What it does
+- PDF to JPG, PNG, HEIC or TIFF at 150, 300 or 600 DPI; transparent PNG/TIFF.
+- Pick pages or ranges; batch convert many PDFs; password-protected PDFs.
+- PDF deck to Instagram carousel (square, portrait, Story) with one background flowing across slides, slide numbers, a swipe cue and a follow card.
+- Brand kits per client: logo, colours (picked from the logo) and @handle.
+- Long image, grid sheet, extract pictures, crop, trim margins, split spreads.
+- Finder right-click "Convert to Images", Apple Shortcuts action, Share to AirDrop.

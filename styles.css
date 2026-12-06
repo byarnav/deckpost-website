@@ -1,368 +1,407 @@
 :root {
-  --bg: #f5f5f7;
-  --surface: #ffffff;
+  --bg: #ffffff;
   --text: #1d1d1f;
   --muted: #6e6e73;
-  --hairline: rgba(0, 0, 0, 0.10);
-  --accent: #7a4cf0;
-  --accent-soft: rgba(122, 76, 240, .10);
-  --pink: #f0607a;
-  --max: 1120px;
-  --ease: cubic-bezier(.22, 1, .36, 1);
+  --line: #d2d2d7;
+  --soft: #f5f5f7;
+  --card: #f5f5f7;
+  --accent: #0071e3;
+  --accent-hover: #0077ed;
+  --accent-text: #ffffff;
+  --g1: #1fa855;
+  --hero-g1: #1d1d1f;
+  --hero-g2: #515154;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --text: #f5f5f7;
+    --muted: #86868b;
+    --line: #2c2c2e;
+    --soft: #111113;
+    --card: #161617;
+    --accent: #2997ff;
+    --accent-hover: #40a2ff;
+    --accent-text: #ffffff;
+    --g1: #30d158;
+    --hero-g1: #ffffff;
+    --hero-g2: #a1a1a6;
+  }
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  color: var(--text);
   background: var(--bg);
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  font: 17px/1.52 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-a { color: inherit; text-decoration: none; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
 img { display: block; max-width: 100%; height: auto; }
-::selection { background: rgba(122, 76, 240, .18); }
 
-.section-shell {
-  width: min(calc(100% - 48px), var(--max));
-  margin-inline: auto;
-}
+.wrap { max-width: 780px; margin: 0 auto; padding-left: 22px; padding-right: 22px; }
+.wrap-wide { max-width: 1024px; margin: 0 auto; padding-left: 22px; padding-right: 22px; }
+.section-shell { max-width: 780px; margin: 0 auto; padding-left: 22px; padding-right: 22px; }
 
-/* Header */
+/* Sticky Apple Local Nav Bar */
+.bar,
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  height: 52px;
-  border-bottom: 1px solid rgba(0, 0, 0, .07);
-  background: rgba(250, 250, 252, .8);
+  position: sticky; top: 0; z-index: 20;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 65%, transparent);
 }
+.bar-inner,
 .nav-shell {
-  width: min(calc(100% - 48px), var(--max));
-  height: 100%;
-  margin-inline: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 52px;
 }
+.nav-shell { max-width: 1024px; margin: 0 auto; padding: 0 22px; }
+.mark,
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 15px;
-  font-weight: 650;
-  letter-spacing: -.015em;
+  display: inline-flex; align-items: center; gap: 9px;
+  color: var(--text); font-weight: 600; font-size: 19px;
+  letter-spacing: -0.025em;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
 }
+.mark img,
 .brand img { border-radius: 6px; }
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 26px;
-  font-size: 13px;
-  color: #424245;
-}
-.nav-links a { transition: color .2s ease; }
+.mark:hover,
+.brand:hover { text-decoration: none; }
+nav,
+.nav-links { display: flex; align-items: center; gap: 24px; }
+nav a,
+.nav-links a { color: var(--muted); font-size: 13px; letter-spacing: -0.01em; transition: color 0.15s ease; }
+nav a:hover,
 .nav-links a:hover,
-.nav-links a[aria-current="page"] { color: #000; }
+.nav-links a[aria-current="page"] { color: var(--text); text-decoration: none; }
+
+/* Typography & Section Rhythm */
+section { padding-top: 80px; padding-bottom: 16px; }
+.eyebrow,
+.product-label {
+  font-size: 17px; font-weight: 600; color: var(--muted);
+  margin: 0 0 8px; letter-spacing: -0.01em;
+}
+h1.eyebrow {
+  font-family: inherit;
+  line-height: inherit;
+  margin: 0 0 8px;
+}
+h1:not(.eyebrow), h2, h3, .statement {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  letter-spacing: -0.03em; margin: 0;
+}
+h1:not(.eyebrow), .statement {
+  font-size: clamp(40px, 6.8vw, 72px);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.038em;
+  text-wrap: balance;
+}
+h2 { font-size: clamp(32px, 4.8vw, 48px); line-height: 1.08; font-weight: 700; margin-bottom: 14px; }
+h3 { font-size: 20px; line-height: 1.25; font-weight: 600; margin-bottom: 10px; }
+.fine { color: var(--muted); font-size: 13px; line-height: 1.45; margin: 16px 0 0; }
 
 /* Hero */
-.hero {
-  text-align: center;
-  padding: 96px 0 40px;
-  background: var(--surface);
-}
-.hero-copy { max-width: 880px; margin: 0 auto; }
-.app-icon {
-  width: 96px;
-  height: 96px;
-  margin: 0 auto 20px;
-}
-.product-label,
-.section-eyebrow {
-  margin: 0;
-  font-size: 15px;
-  line-height: 1.25;
-  font-weight: 650;
-  letter-spacing: -.01em;
-  color: var(--muted);
-}
-.hero h1 {
-  margin: 10px 0 0;
-  font-size: clamp(48px, 8vw, 96px);
-  line-height: .98;
-  letter-spacing: -.055em;
-  font-weight: 700;
-}
-.hero h1 span {
-  background: linear-gradient(90deg, var(--pink), var(--accent));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.hero-lede {
-  max-width: 680px;
-  margin: 26px auto 0;
-  font-size: clamp(19px, 2.2vw, 25px);
-  line-height: 1.4;
-  letter-spacing: -.02em;
-  color: var(--muted);
-}
-.hero-points {
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.hero-points li {
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 14px;
-  font-weight: 600;
-}
-.store-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 30px;
-  min-height: 48px;
-  padding: 0 22px;
-  border-radius: 999px;
-  background: #1d1d1f;
-  color: #fff;
-  font-size: 15px;
-  font-weight: 560;
-}
-.compatibility {
-  margin: 16px 0 0;
-  color: #86868b;
-  font-size: 13px;
-}
-.hero-slides {
-  margin: 64px auto 0;
-  display: flex;
-  justify-content: center;
-  gap: 24px;
-}
-.hero-slides img {
-  flex: 0 1 280px;
-  min-width: 0;
-  border-radius: 10px;
-  box-shadow: 0 24px 50px rgba(0, 0, 0, .14), 0 3px 10px rgba(0, 0, 0, .06);
-}
+.hero { padding-bottom: 16px; text-align: center; }
 
-/* Features: one feature per row, Apple product page style */
-.features-intro { padding: 56px 0 120px; text-align: center; background: var(--surface); }
-.features-intro .section-heading { max-width: 820px; }
-.section-heading h2,
-.support-heading h2 {
-  margin: 10px 0 0;
-  font-size: clamp(38px, 5.5vw, 64px);
-  line-height: 1.04;
-  letter-spacing: -.045em;
-  font-weight: 700;
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+.hero-actions { justify-content: center; }
+.btn {
+  display: inline-block; padding: 12px 26px; border-radius: 980px;
+  font-size: 16px; font-weight: 500; letter-spacing: -0.01em;
+  border: 1px solid var(--line); color: var(--text); background: transparent;
+  transition: all 0.18s ease;
 }
-.feature-row { padding: 120px 0; background: var(--bg); }
-.feature-row:nth-of-type(even) { background: var(--surface); }
-.feature-copy { text-align: center; max-width: 720px; margin: 0 auto; }
-.feature-copy h2 {
-  margin: 0;
-  font-size: 48px;
-  line-height: 1.08;
-  letter-spacing: -.035em;
-  font-weight: 700;
-}
-.feature-copy p {
-  max-width: 640px;
-  margin: 16px auto 0;
-  color: var(--muted);
-  font-size: 20px;
-  line-height: 1.5;
-}
-.feature-media { margin-top: 48px; display: flex; justify-content: center; }
-.feature-media img { max-width: 100%; height: auto; }
+.btn:hover { text-decoration: none; background: var(--soft); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.btn.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 
-/* App windows: real window corners (24 px on macOS 26), hairline edge, big soft shadow */
-.shot.window,
-.shot.sheet {
-  border-radius: 24px;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, .10), 0 40px 80px rgba(0, 0, 0, .16), 0 6px 18px rgba(0, 0, 0, .06);
+/* FAQ Accordion */
+.faq-header {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-bottom: 28px; gap: 16px;
 }
-.shot.sheet { border-radius: 26px; }
-.shot.finder { border-radius: 24px 24px 12px 12px; }
+.faq-header h2 { margin-bottom: 0; }
+.expand-btn {
+  appearance: none; border: 0; background: none;
+  color: var(--accent); font-size: 15px; font-weight: 500;
+  cursor: pointer; padding: 4px 0; white-space: nowrap;
+}
+.expand-btn:hover { text-decoration: underline; }
+.faq { border-top: 1px solid var(--line); }
+details { border-bottom: 1px solid var(--line); }
+summary {
+  cursor: pointer; list-style: none; padding: 18px 36px 18px 0;
+  position: relative; font-weight: 600; font-size: 17px; letter-spacing: -0.01em;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+"; position: absolute; right: 4px; top: 16px;
+  font-size: 22px; color: var(--muted); font-weight: 300;
+}
+details[open] summary::after { content: "\2212"; }
+details p { margin: 0 0 18px; color: var(--muted); max-width: 40em; line-height: 1.55; font-size: 16px; }
 
-/* Swipe strip: whole strip on desktop, sideways-scroll box on phone */
-.strip-scroll { max-width: 1000px; width: 100%; }
-.strip-track { position: relative; }
-.snap { display: none; }
-.strip {
-  width: 100%;
-  border-radius: 10px;
-  box-shadow: 0 24px 50px rgba(0, 0, 0, .14), 0 3px 10px rgba(0, 0, 0, .06);
-}
+details ul { margin: 0 0 18px; padding-left: 20px; color: var(--muted); max-width: 40em; line-height: 1.55; font-size: 16px; }
+details li { margin-bottom: 6px; }
 
-/* Private band */
-.private-band {
-  background: #000;
-  color: #f5f5f7;
-}
-.private-inner { padding: 110px 0; }
-.section-eyebrow.light { color: #a1a1a6; }
-.private-inner h2 {
-  margin: 10px 0 0;
-  font-size: clamp(38px, 5.5vw, 64px);
-  line-height: 1.04;
-  letter-spacing: -.045em;
-}
-.private-inner > p:not(.section-eyebrow) {
-  max-width: 680px;
-  margin: 26px 0 0;
-  font-size: clamp(18px, 2vw, 24px);
-  line-height: 1.45;
-  color: #a1a1a6;
-}
-.private-inner a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-
-/* Support */
-.support { padding: 110px 0; }
-.support-heading > p {
-  max-width: 640px;
-  margin: 20px 0 0;
-  font-size: 19px;
-  line-height: 1.5;
-  color: var(--muted);
-}
-.mail-link {
-  color: var(--accent);
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
-.mail-link:hover { text-decoration: underline; text-underline-offset: 3px; }
-.faq {
-  margin-top: 48px;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-.faq-item {
-  background: var(--surface);
-  border: 1px solid var(--hairline);
-  border-radius: 18px;
-  padding: 26px 28px;
-}
-.faq-item h3 { margin: 0; font-size: 18px; letter-spacing: -.02em; }
-.faq-item p { margin: 8px 0 0; color: var(--muted); font-size: 16px; line-height: 1.55; }
-
-/* Plain pages (privacy, 404, support redirect) */
-.page-hero { padding: 88px 0 96px; }
-.page-header { max-width: 680px; margin-bottom: 40px; }
-.page-header h1 {
-  font-size: clamp(38px, 4.5vw, 56px);
-  letter-spacing: -.03em;
-  margin: 12px 0 14px;
-  line-height: 1.08;
-}
+/* Plain pages (privacy.html, 404.html, support.html) */
+.page-hero { padding-top: 64px; padding-bottom: 80px; }
+.page-header { max-width: 680px; margin-bottom: 32px; }
+.page-header h1 { font-size: clamp(32px, 4.5vw, 48px); margin: 8px 0 10px; }
 .page-date { color: var(--muted); font-size: 14px; margin: 0; }
 .page-card {
-  background: var(--surface);
-  border-radius: 20px;
-  border: 1px solid var(--hairline);
-  padding: 40px;
-  max-width: 760px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, .03);
+  background: var(--card);
+  border-radius: 24px;
+  padding: 36px 40px;
+  max-width: 740px;
 }
-.page-block {
-  padding: 24px 0;
-  border-bottom: 1px solid var(--hairline);
-}
+.page-block { padding: 20px 0; border-bottom: 1px solid var(--line); }
 .page-block:first-child { padding-top: 0; }
 .page-block:last-child { padding-bottom: 0; border-bottom: none; }
-.page-block h2 { font-size: 20px; margin: 0 0 10px; letter-spacing: -.02em; }
+.page-block h2 { font-size: 20px; margin: 0 0 8px; }
 .page-block p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
-.page-lede { margin: 0; color: var(--muted); font-size: 19px; line-height: 1.5; }
+.page-lede { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.5; }
+.mail-link { color: var(--accent); font-weight: 500; }
 
 /* Footer */
+.foot,
 .site-footer {
-  padding: 32px 0 42px;
-  border-top: 1px solid var(--hairline);
-  color: var(--muted);
-  font-size: 13px;
+  margin-top: 72px;
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+  padding: 36px 22px 44px;
+  color: var(--muted); font-size: 13px; line-height: 1.6;
 }
-.footer-content { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.footer-content p { margin: 0; }
-.footer-content a:hover { color: var(--text); }
-.footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+.foot-inner,
+.footer-content { max-width: 1024px; margin: 0 auto; }
+.footer-content { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.footer-links { display: flex; gap: 20px; }
+.foot p, .footer-content p { margin: 0; }
+.foot .foot-legal { margin-top: 14px; font-size: 11px; line-height: 1.5; text-wrap: pretty; }
 
-/* Reveal */
-.reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity .85s var(--ease), transform .85s var(--ease);
-}
-.reveal.revealed { opacity: 1; transform: translateY(0); }
-.no-js .reveal { opacity: 1; transform: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+/* Responsive */
+@media (max-width: 640px) {
+  section { padding-top: 56px; }
+  nav, .nav-links { gap: 14px; }
+  .page-card { padding: 28px 22px; border-radius: 20px; }
+  .footer-content { flex-direction: column; align-items: flex-start; }
 }
 
+/* First screen: one MacBook */
+.first { padding-top: 22px; }
+.first-title:not(.eyebrow) { font-size: clamp(34px, 5.6vw, 60px); }
+.nowrap { white-space: nowrap; }
+.first-lead { margin: 10px auto 0; color: var(--muted); font-size: clamp(17px, 2.1vw, 22px); line-height: 1.35; text-wrap: balance; }
+.first .actions { margin-top: 36px; }
+.first .fine { margin-top: 18px; }
+.btn.soon, .btn.soon:hover { cursor: default; background: var(--accent); border-color: var(--accent); }
+
+.story {
+  position: relative; overflow: hidden; margin-top: 20px; padding: 18px 28px 48px;
+  border-radius: 28px; background: var(--card);
+}
+/* As big as fits with the words and the button still in view */
+.story .mac { max-width: clamp(440px, (100vh - 410px) * 1.719, 880px); margin: 0 auto; }
+.story-label { margin: 0; font-size: 17px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.story-arrow { width: 26px; height: 26px; color: var(--muted); position: relative; }
+.story-arrow::before {
+  content: ""; position: absolute; inset: 6px 9px 6px 3px;
+  border: solid currentColor; border-width: 3px 3px 0 0; transform: rotate(45deg);
+}
+.story-toggle {
+  position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%);
+  min-width: 96px; min-height: 30px; padding: 4px 16px;
+  border: 0; border-radius: 980px; background: var(--accent); color: var(--accent-text);
+  font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.story-toggle.is-playing { background: color-mix(in srgb, var(--text) 10%, transparent); color: var(--text); }
+
+/* Apple's 14-inch MacBook Pro picture, baked with the app on its screen. Rules from Apple:
+   never redraw, crop, cover or add a shadow to it, and nothing may fly out of its screen.
+   The box is the visible Mac; the picture's empty margin hangs outside it.
+   The recording lives inside .mac-screen, under the menu bar. */
+.mac { position: relative; width: 100%; aspect-ratio: 3860 / 2245; }
+.mac-shot { position: absolute; left: 0; top: -10.29%; width: 100%; }
+.mac-screen {
+  position: absolute; left: 10.829%; top: 2.049%; width: 78.342%; height: 88.463%;
+  container-type: inline-size; overflow: hidden; color: #1d1d1f;
+}
+.clip {
+  position: absolute; left: 0; right: 0; top: 3.32cqw; bottom: 0;
+  overflow: hidden; border-radius: 0 0 2.2cqw 2.2cqw; background: #f5f5f7;
+}
+.clip img, .clip video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.clip video { opacity: 0; }
+.clip video.is-on { opacity: 1; }
+
+/* PDF file and phone (also used in Uses) */
+.file { width: 100%; display: flex; flex-direction: column; align-items: center; }
+.file-paper {
+  position: relative; width: 100%; aspect-ratio: 0.76; overflow: hidden;
+  padding: 22% 9% 0; background: #fff; border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+.file-paper::after {
+  content: ""; position: absolute; top: 0; right: 0; width: 20%; aspect-ratio: 1;
+  background: linear-gradient(45deg, #d8d8de 50%, var(--card) 50%); border-bottom-left-radius: 5px;
+}
+.file-paper img { width: 100%; margin-bottom: 5%; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1); }
+.file-type {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 5% 0;
+  background: #e5252a; color: #fff; font-size: calc(var(--file) * 0.23); line-height: 1; letter-spacing: 0.04em;
+}
+.file-name { margin-top: 10px; font-size: 14px; font-weight: 600; }
+.file-meta { color: var(--muted); font-size: 13px; }
+/* Apple's iPhone 18 Pro Max picture, baked with its screen. Same rules as the Mac. */
+.phone { position: relative; width: 100%; aspect-ratio: 1470 / 3000; container-type: inline-size; }
+.phone-shot { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+
+/* Short laptop screens: keep the buttons in view */
+@media (min-width: 901px) and (max-height: 800px) {
+  .first { padding-top: 10px; }
+  .first-title:not(.eyebrow) { font-size: 46px; }
+  .first-lead { margin-top: 4px; font-size: 18px; }
+  .story { margin-top: 12px; padding-top: 12px; padding-bottom: 44px; }
+  .story .mac { max-width: clamp(440px, (100vh - 350px) * 1.719, 880px); }
+  .first .actions { margin-top: 20px; }
+  .first .fine { margin-top: 10px; }
+}
 @media (max-width: 900px) {
-  .faq { grid-template-columns: 1fr; }
+  .story-label { font-size: 14px; }
+}
+@media (max-width: 640px) {
+  .story { margin: 16px -14px 0; padding: 14px 4px 44px; border-radius: 20px; }
+  /* Phones: the close-up recording, no MacBook, so the words on it are big enough */
+  .story .mac { max-width: 480px; aspect-ratio: 5 / 4; }
+  .mac-shot { display: none; }
+  .mac-screen { left: 0; top: 0; width: 100%; height: 100%; }
+  .clip { top: 0; border-radius: 14px; }
+  .story-label { font-size: 12px; }
+  .file-name, .file-meta { font-size: 10px; }
+  .file-name { margin-top: 6px; }
+  .story-arrow { width: 10px; height: 16px; }
+  .story-arrow::before { inset: 4px 3px 4px 0; border-width: 2px 2px 0 0; }
+  .first .btn { padding: 11px 16px; font-size: 14px; }
+}
+@media (max-width: 420px) {
+  .bar-inner { padding-left: 16px; padding-right: 16px; }
+  .bar .mark { font-size: 17px; gap: 6px; }
+  .bar nav { gap: 10px; }
+  .bar nav a { font-size: 12px; }
+}
+@media (max-width: 350px) {
+  .first.wrap-wide { padding-left: 16px; padding-right: 16px; }
+  .first-title:not(.eyebrow) { font-size: 31px; }
+  .story-label { font-size: 11px; }
+  .file-name, .file-meta { font-size: 9px; }
+  .first .btn { padding: 10px; font-size: 13px; }
+  .bar .mark span { display: none; }
 }
 
-@media (max-width: 680px) {
-  .section-shell,
-  .nav-shell { width: min(calc(100% - 32px), var(--max)); }
-  .site-header { height: 48px; }
-  .nav-links { gap: 16px; font-size: 13px; }
-  .hero { padding: 56px 0 24px; }
-  .app-icon { width: 76px; height: 76px; }
-  .hero-slides { margin-top: 44px; gap: 10px; }
-  .hero-slides img { border-radius: 6px; }
-  .features-intro { padding: 32px 0 72px; }
-  .feature-row { padding: 72px 0; }
-  .feature-copy h2 { font-size: 30px; }
-  .feature-copy p { font-size: 17px; }
-  .feature-media { margin-top: 32px; }
-  .shot.window, .shot.sheet { border-radius: 12px; }
-  .shot.finder { border-radius: 12px; }
-  .strip-scroll {
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    margin-inline: -16px;
-    width: calc(100% + 32px);
-    max-width: none;
-    padding: 0 16px;
-    scrollbar-width: none;
-  }
-  .strip-scroll::-webkit-scrollbar { display: none; }
-  .strip-track { width: 1120px; }
-  .snap { display: block; position: absolute; top: 0; bottom: 0; width: 224px; scroll-snap-align: center; }
-  .snap:nth-child(1) { left: 0; }
-  .snap:nth-child(2) { left: 224px; }
-  .snap:nth-child(3) { left: 448px; }
-  .snap:nth-child(4) { left: 672px; }
-  .snap:nth-child(5) { left: 896px; }
-  .strip { width: 1120px; max-width: none; height: 280px; box-shadow: none; }
-  .private-inner { padding: 80px 0; }
-  .support { padding: 80px 0; }
-  .support-heading > p { font-size: 17px; }
-  .faq-item { padding: 22px; }
-  .page-hero { padding: 56px 0 72px; }
-  .page-card { padding: 26px 22px; }
-  .footer-content { align-items: flex-start; flex-direction: column; }
-  .footer-links { gap: 18px; }
+/* Uses: words on top, one big picture below.
+   --shot is the iPhone's width: as big as fits on the screen, always whole (Apple: never crop it). */
+.uses-title { margin-bottom: 28px; text-align: center; text-wrap: balance; }
+.use {
+  margin-bottom: 20px; padding: 56px 32px;
+  border-radius: 28px; background: var(--card); text-align: center;
 }
+.use-copy { margin-bottom: 36px; }
+.use h3 { font-size: 48px; line-height: 1.08; text-wrap: balance; }
+.use-copy p { margin: 0 auto; max-width: 32em; color: var(--muted); font-size: 21px; line-height: 1.4; text-wrap: balance; }
+.use-pic {
+  --file: 160px; --shot: clamp(270px, (100vh - 90px) * 0.49, 340px);
+  display: flex; align-items: center; justify-content: center; gap: 24px; min-width: 0;
+}
+.use-pic .file { width: var(--file); flex: none; }
+.use-pic .file-name { font-size: 16px; }
+.use-pic .file-meta { font-size: 14px; }
+.use-pic .story-arrow { width: 26px; height: 26px; flex: none; }
+.use-pic .story-arrow::before { inset: 6px 9px 6px 3px; border-width: 3px 3px 0 0; }
+.use-pic .phone { width: var(--shot); flex: none; }
+/* The next pictures stand beside the iPhone: Apple says nothing may look like it comes out of it */
+.use-post { display: grid; grid-template-columns: auto 160px; grid-template-rows: auto auto; align-content: center; column-gap: 20px; row-gap: 16px; flex: none; }
+.use-post .phone { grid-row: 1 / 3; }
+.peek { width: 100%; border-radius: 12px; }
+.peek:nth-child(2) { align-self: end; }
+.peek:nth-child(3) { align-self: start; }
+.jpgs { flex: 0 1 620px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+.jpg { color: var(--muted); font-size: 14px; line-height: 1.3; }
+.jpg:first-child { grid-column: 1 / -1; }
+.jpg img { width: 100%; margin-bottom: 7px; border-radius: 8px; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16); }
+.jpgs-more { grid-column: 1 / -1; color: var(--muted); font-size: 15px; }
+
+/* Send it: a close-up of the real Share menu. The screenshot is 2x, so do not show it much wider than this. */
+.send-side { flex: none; }
+.send-side .story-label { margin-bottom: 14px; }
+.send-mac { flex: 0 1 460px; min-width: 0; }
+.share-close { position: relative; overflow: hidden; padding: 12px; border-radius: 20px; background: #fff; }
+.share-close picture { display: block; }
+.share-close img { width: 100%; }
+/* Ring round AirDrop: places are measured on the screenshot, inside the 12px padding */
+.share-ring {
+  position: absolute; border: 3px solid #0071e3; border-radius: 9px;
+  left: calc(12px + (100% - 24px) * 0.304); width: calc((100% - 24px) * 0.554);
+  top: calc(12px + (100% - 24px) * 0.416); height: calc((100% - 24px) * 0.08);
+}
+
+@media (max-width: 1000px) {
+  .use-pic { --file: 120px; --shot: clamp(270px, (100vh - 90px) * 0.49, 310px); gap: 16px; }
+  .use-post { grid-template-columns: auto 124px; column-gap: 14px; }
+}
+/* Side by side, the menu's words would get too small here */
+@media (max-width: 900px) {
+  .use-send { flex-direction: column; }
+  .use-send .story-arrow { transform: rotate(90deg); }
+  .send-mac { flex: none; width: 100%; max-width: 460px; }
+}
+/* Narrow: before on top, after under it */
+@media (max-width: 800px) {
+  .use-pic { flex-direction: column; }
+  .use-pic .story-arrow { transform: rotate(90deg); }
+  .jpgs { flex: none; width: 100%; max-width: 560px; }
+}
+@media (max-width: 640px) {
+  .uses-title { font-size: 30px; }
+  .use { padding: 36px 10px; border-radius: 20px; }
+  .use-copy { margin-bottom: 24px; }
+  .use h3 { font-size: 32px; }
+  .use-copy p { padding: 0 8px; font-size: 18px; }
+  .use-pic { --file: 96px; }
+  .use-pic .file-name { font-size: 14px; }
+  .use-pic .file-meta { font-size: 12px; }
+  .send-side .story-label { font-size: 15px; }
+}
+@media (max-width: 520px) {
+  .use-pic { --shot: min(300px, 100vw - 64px); }
+  .use-post { display: block; }
+  .peek { display: none; }
+  .share-ring {
+    left: calc(12px + (100% - 24px) * 0.0274); width: calc((100% - 24px) * 0.774);
+  }
+}
+
+/* Privacy: the same header as the home page */
+.home-header { border: 0; }
+.home-header .nav-shell { max-width: 1068px; }
+.home-header .brand { gap: 7px; font-size: 17px; letter-spacing: normal; }
+.home-header .nav-links { gap: 28px; }
+.home-header .nav-links a { color: var(--text); font-size: 12px; letter-spacing: normal; white-space: nowrap; }
+.home-header .nav-links .price-pill { padding: 4px 12px; border-radius: 999px; background: #0071e3; color: #fff; line-height: 1.47; }
+@media (max-width: 760px) { .home-header .nav-links { gap: 14px; } }
+@media (max-width: 374px) {
+  .home-header .nav-shell { padding: 0 16px; }
+  .home-header .nav-links { gap: 10px; }
+  .home-header .nav-brands { display: none; }
+}
+@media (max-width: 480px) { .home-header .nav-brands { display: none; } }
+@media (max-width: 359px) { .home-header .nav-faq { display: none; } }
