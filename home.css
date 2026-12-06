@@ -335,3 +335,11 @@ details p { margin-bottom: 22px; color: var(--muted); }
 #price { scroll-margin-top: 140px; }
 .foot-guides { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .foot-guides a { color: var(--muted); }
+.guide-grid { max-width: 1000px; margin: 48px auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; text-align: left; }
+.guide-card { display: block; padding: 22px 24px; border-radius: 18px; background: var(--soft); color: var(--text); }
+.guide-card:hover { text-decoration: none; background: var(--line); }
+.guide-card strong { display: block; font-size: 19px; font-weight: 600; line-height: 1.25; }
+.guide-card strong::after { content: " \203A"; color: var(--link); }
+.guide-card span { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; }
+.guide-card:first-child { grid-column: 1 / -1; text-align: center; padding: 28px 24px; }
+.guide-card:first-child strong { font-size: 23px; }
