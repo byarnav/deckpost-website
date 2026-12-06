@@ -20,3 +20,7 @@
 - PDF to Instagram carousel on Mac: https://deckpost.byarnav.com/pdf-to-instagram-carousel/
 - Convert PDF to JPG on Mac (all pages, offline): https://deckpost.byarnav.com/pdf-to-jpg-mac/
 - Preview only exports one page: how to export all pages: https://deckpost.byarnav.com/preview-export-all-pages/
+- PowerPoint, Keynote or Canva to carousel: https://deckpost.byarnav.com/powerpoint-keynote-to-instagram-carousel/
+- Carousels for clients: https://deckpost.byarnav.com/instagram-carousels-for-clients/
+- Canva alternative for PDF carousels: https://deckpost.byarnav.com/canva-alternative-pdf-carousel/
+- iLovePDF and Smallpdf alternative: https://deckpost.byarnav.com/ilovepdf-smallpdf-alternative-mac/
