@@ -331,3 +331,5 @@ details p { margin-bottom: 22px; color: var(--muted); }
   .badge img { height: 48px; }
   .tile-price { padding-top: 40px; padding-bottom: 40px; }
 }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+#price { scroll-margin-top: 140px; }
