@@ -319,3 +319,15 @@ details p { margin-bottom: 22px; color: var(--muted); }
 .store-link { color: var(--accent); font-weight: 600; }
 @media (max-width: 480px) { .nav-brands { display: none; } }
 @media (max-width: 359px) { .bar nav .nav-faq { display: none; } }
+/* Official Apple badge: never stretch, keep clear space around it */
+.hero-links { margin-top: 36px; margin-bottom: 20px; }
+.badge { display: inline-block; line-height: 0; }
+.badge img { display: block; width: auto; height: 54px; }
+.tile-price { flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 0; padding-top: 56px; padding-bottom: 56px; }
+.tile-price p { margin-top: 10px; color: rgb(255 255 255 / .78); }
+.tile-price .badge { margin-top: 32px; }
+@media (max-width: 640px) {
+  .hero-links { margin-top: 28px; }
+  .badge img { height: 48px; }
+  .tile-price { padding-top: 40px; padding-bottom: 40px; }
+}
