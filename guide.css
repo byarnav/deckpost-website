@@ -1,0 +1,36 @@
+/* Guide pages (/pdf-to-instagram-carousel/ etc.). Loaded after home.css. */
+.guide { max-width: 760px; margin: auto; padding: 48px var(--gutter) 88px; }
+.crumbs { font-size: 13px; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+.guide h1 { margin-top: 14px; font-size: clamp(36px, 5vw, 54px); line-height: 1.08; }
+.guide .intro { margin-top: 18px; color: var(--muted); font-size: 21px; line-height: 1.4; }
+.answer { margin-top: 32px; padding: 22px 24px; border-radius: 18px; background: var(--soft); font-size: 19px; line-height: 1.45; }
+.answer strong { font-weight: 600; }
+.guide h2 { margin: 64px 0 16px; font-size: clamp(28px, 3.4vw, 36px); line-height: 1.12; }
+.guide h3 { margin: 28px 0 8px; font-size: 21px; font-weight: 600; }
+.guide p { margin-top: 12px; }
+.guide ol, .guide ul { margin: 12px 0 0; padding-left: 24px; }
+.guide li { margin-top: 10px; }
+.guide figure { margin: 36px 0 0; }
+.guide figure img { margin: auto; border-radius: 12px; }
+.guide figure .shot { box-shadow: 0 12px 40px rgb(0 0 0 / .14); }
+.guide figcaption { margin-top: 14px; text-align: center; color: var(--muted); font-size: 14px; }
+.row { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 12px; }
+.row img { border-radius: 10px; }
+.table-wrap { margin-top: 20px; overflow-x: auto; }
+.guide table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; line-height: 1.4; }
+.guide th, .guide td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.guide th { font-weight: 600; }
+.guide tr.us td { background: var(--soft); font-weight: 600; }
+.note { margin-top: 12px; color: var(--muted); font-size: 14px; }
+.guide details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+.guide summary { cursor: pointer; font-weight: 600; font-size: 19px; }
+.guide details p { color: var(--muted); }
+.cta { margin-top: 72px; padding: 48px 24px; border-radius: 28px; background: linear-gradient(140deg, #6c203f, #2c0b1a); color: #fff; text-align: center; scroll-margin-top: 140px; }
+.cta h2 { margin: 0; color: #fff; }
+.cta p { margin-top: 10px; color: rgb(255 255 255 / .78); }
+.cta .badge { margin-top: 28px; }
+.more { margin-top: 56px; font-size: 15px; }
+.more ul { list-style: none; padding: 0; }
+.sources { margin-top: 48px; color: var(--muted); font-size: 13px; }
+.sources a { color: var(--muted); text-decoration: underline; }

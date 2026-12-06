@@ -15,3 +15,8 @@
 - Brand kits per client: logo, colours (picked from the logo) and @handle.
 - Long image, grid sheet, extract pictures, crop, trim margins, split spreads.
 - Finder right-click "Convert to Images", Apple Shortcuts action, Share to AirDrop.
+
+## Guides
+- PDF to Instagram carousel on Mac: https://deckpost.byarnav.com/pdf-to-instagram-carousel/
+- Convert PDF to JPG on Mac (all pages, offline): https://deckpost.byarnav.com/pdf-to-jpg-mac/
+- Preview only exports one page: how to export all pages: https://deckpost.byarnav.com/preview-export-all-pages/

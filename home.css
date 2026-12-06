@@ -333,3 +333,5 @@ details p { margin-bottom: 22px; color: var(--muted); }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 #price { scroll-margin-top: 140px; }
+.foot-guides { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.foot-guides a { color: var(--muted); }

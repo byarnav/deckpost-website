@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview Only Exports One Page? Export All PDF Pages as Images on Mac | DeckPost</title>
+<meta name="description" content="Mac Preview exports one PDF page at a time. Here are the free ways (Shortcuts, Automator) and the one-click way to export every page as JPG or PNG.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://deckpost.byarnav.com/preview-export-all-pages/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DeckPost">
+<meta property="og:url" content="https://deckpost.byarnav.com/preview-export-all-pages/">
+<meta property="og:title" content="Preview Only Exports One Page? Export All PDF Pages as Images on Mac | DeckPost">
+<meta property="og:description" content="Mac Preview exports one PDF page at a time. Here are the free ways (Shortcuts, Automator) and the one-click way to export every page as JPG or PNG.">
+<meta property="og:image" content="https://deckpost.byarnav.com/assets/shots/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/home.css?v=9">
+<link rel="stylesheet" href="/guide.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "DeckPost",
+     "item": "https://deckpost.byarnav.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Export all pages from Preview",
+     "item": "https://deckpost.byarnav.com/preview-export-all-pages/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Preview only exports one page. Here’s how to get them all.",
+   "description": "Mac Preview exports one PDF page at a time. Here are the free ways (Shortcuts, Automator) and the one-click way to export every page as JPG or PNG.",
+   "datePublished": "2026-12-06",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://deckpost.byarnav.com/preview-export-all-pages/",
+   "image": "https://deckpost.byarnav.com/assets/shots/og.png",
+   "author": {
+    "@type": "Person",
+    "name": "Arnav",
+    "url": "https://byarnav.com"
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Arnav",
+    "url": "https://byarnav.com"
+   },
+   "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://deckpost.byarnav.com/#app",
+    "name": "DeckPost: PDF to Images",
+    "operatingSystem": "macOS 14 or later",
+    "applicationCategory": "DesignApplication",
+    "downloadUrl": "https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12",
+    "offers": {
+     "@type": "Offer",
+     "price": "4.99",
+     "priceCurrency": "USD",
+     "url": "https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does Preview only export one page of my PDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Preview’s Export saves the page you are on as one image. Image formats like JPEG hold one picture, so it does not save the other pages."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I export all PDF pages as images on a Mac for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use Shortcuts with the Make Image from PDF Page action, or Automator with Render PDF Pages as Images."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the fastest way?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Drop the PDF into DeckPost and click Convert, or right-click the PDF in Finder and choose Convert to Images."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my PDF uploaded?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Preview, Shortcuts and DeckPost all work on your Mac."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-inner">
+    <a class="mark" href="/"><img src="/assets/favicon.png" alt="" width="24" height="24">DeckPost</a>
+    <nav aria-label="Primary">
+      <a href="/#features">Features</a>
+      <a class="nav-brands" href="/#brands">Brands</a>
+      <a class="nav-faq" href="/#faq">FAQ</a>
+      <a class="price-pill" href="#get">Get DeckPost</a>
+    </nav>
+  </div>
+</header>
+
+<main class="guide">
+  <p class="crumbs"><a href="/">DeckPost</a> &rsaquo; Export all pages from Preview</p>
+  <h1>Preview only exports one page. Here&rsquo;s how to get them all.</h1>
+  <p class="intro">Three ways to turn every page of a PDF into images on your Mac, from free to one click.</p>
+  <p class="answer"><strong>Short answer:</strong> Preview&rsquo;s Export saves one page. To get every page, build a free Shortcut with <strong>Make Image from PDF Page</strong>, or drop the PDF into DeckPost and click <strong>Convert</strong>.</p>
+
+  <h2>Why Preview gives you one page</h2>
+  <p>In Preview, <strong>File &rsaquo; Export</strong> with JPEG or PNG saves one image: the page you are on. To get every page, you would export again for each page.</p>
+
+  <h2>The free way: Shortcuts or Automator</h2>
+  <p>macOS can do it for free, but you build it yourself once:</p>
+  <ul>
+    <li><strong>Shortcuts</strong> has an action called <strong>Make Image from PDF Page</strong>. Add it, then a <strong>Save File</strong> action, and turn on &ldquo;Use as Quick Action&rdquo; to run it from Finder.</li>
+    <li><strong>Automator</strong> has an action called <strong>Render PDF Pages as Images</strong>, which does the same.</li>
+  </ul>
+  <p>If you do this once in a while and like setting things up, this is the best free choice.</p>
+
+  <h2>The one-click way: DeckPost</h2>
+  <ol>
+    <li><strong>Drop the PDF into DeckPost.</strong> You see every page.</li>
+    <li><strong>Pick the pages</strong> and the format: JPG, PNG, HEIC or TIFF.</li>
+    <li><strong>Pick a resolution:</strong> 150, 300 or 600 DPI.</li>
+    <li><strong>Click Convert.</strong> Every page becomes its own image.</li>
+  </ol>
+  <p>Or right-click the PDF in Finder and choose <strong>Convert to Images</strong>. It uses your last settings.</p>
+  <figure>
+    <img class="shot" src="/assets/home/demo.webp" alt="Finder showing six JPG files next to the DeckPost window after converting a six-page PDF" width="1600" height="1000" loading="lazy">
+    <figcaption>Every page as its own image, in one click.</figcaption>
+  </figure>
+
+  <h2>Side by side</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th></th><th>Preview</th><th>Shortcuts / Automator</th><th>DeckPost</th></tr></thead>
+    <tbody>
+      <tr><td>All pages at once</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Setup</td><td>None</td><td>Build it yourself</td><td>None</td></tr>
+      <tr><td>Pick pages with previews</td><td>No</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Crop, trim margins, split spreads</td><td>By hand</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Long image, grid sheet, Instagram carousel</td><td>No</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Uploads your file</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Price</td><td>Free</td><td>Free</td><td>$4.99 once</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+      <details><summary>Why does Preview only export one page of my PDF?</summary><p>Preview&rsquo;s Export saves the page you are on as one image. Image formats like JPEG hold one picture, so it does not save the other pages.</p></details>
+      <details><summary>How do I export all PDF pages as images on a Mac for free?</summary><p>Use Shortcuts with the Make Image from PDF Page action, or Automator with Render PDF Pages as Images.</p></details>
+      <details><summary>What is the fastest way?</summary><p>Drop the PDF into DeckPost and click Convert, or right-click the PDF in Finder and choose Convert to Images.</p></details>
+      <details><summary>Is my PDF uploaded?</summary><p>No. Preview, Shortcuts and DeckPost all work on your Mac.</p></details>
+  </section>
+
+  <section class="cta" id="get" aria-labelledby="get-h">
+    <h2 id="get-h">DeckPost for Mac</h2>
+    <p>$4.99 once. No subscription. No upload. macOS&nbsp;14 or later.</p>
+    <a class="badge" href="https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12"><img src="/assets/badges/mac-app-store-white.svg" alt="Download on the Mac App Store" width="195" height="50"></a>
+  </section>
+
+  <nav class="more" aria-label="More guides">
+    <h3>More guides</h3>
+    <ul>
+        <li><a href="/pdf-to-instagram-carousel/">PDF to Instagram carousel</a></li>
+        <li><a href="/pdf-to-jpg-mac/">PDF to JPG on Mac</a></li>
+    </ul>
+  </nav>
+
+  <p class="sources">Facts about other tools come from their own websites, checked on 6 December 2026. Prices and policies change: check their sites. Sources: <a href="https://support.apple.com/guide/preview/convert-graphics-file-types-prvw1012/mac" rel="nofollow noopener">Apple Preview guide</a> &middot; <a href="https://support.apple.com/guide/shortcuts-mac/welcome/mac" rel="nofollow noopener">Apple Shortcuts guide</a></p>
+</main>
+
+<footer class="foot" id="support">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <p>DeckPost for Mac &middot; <a href="https://byarnav.com">byArnav</a></p>
+      <div class="foot-links">
+        <a href="/privacy.html">Privacy</a>
+        <a href="mailto:support@byarnav.com?subject=DeckPost">support@byarnav.com</a>
+      </div>
+    </div>
+    <div class="foot-guides">
+        <a href="/pdf-to-instagram-carousel/">PDF to Instagram carousel</a>
+        <a href="/pdf-to-jpg-mac/">PDF to JPG on Mac</a>
+        <a href="/preview-export-all-pages/">Export all pages from Preview</a>
+    </div>
+    <p class="foot-legal">Apple, AirDrop, Finder, Keynote, Mac, macOS, Preview and Shortcuts are trademarks of Apple&nbsp;Inc., registered in the U.S. and other countries and regions. Mac&nbsp;App&nbsp;Store is a service mark of Apple&nbsp;Inc. Instagram is a trademark of Meta Platforms,&nbsp;Inc. Other product names are trademarks of their owners. DeckPost is not affiliated with or endorsed by any of them.</p>
+  </div>
+</footer>
+</body>
+</html>
