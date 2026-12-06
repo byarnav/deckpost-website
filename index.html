@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DeckPost: PDF to Images &amp; Instagram Carousels for Mac</title>
-<meta name="description" content="DeckPost is a Mac app that turns PDF pages into JPG, PNG, HEIC or TIFF images, and PDF decks into branded Instagram carousels and Stories. Works offline. $4.99 once on the Mac App Store.">
+<meta name="description" content="Turn PDF pages into JPG, PNG, HEIC or TIFF images, or PDF decks into branded Instagram carousels on your Mac. Offline, no upload. $4.99 once on App Store.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://deckpost.byarnav.com/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -30,11 +30,42 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "Organization",
+   "@id": "https://byarnav.com/#organization",
+   "name": "byArnav",
+   "url": "https://byarnav.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://byarnav.com/logo.png",
+    "width": 512,
+    "height": 512
+   },
+   "email": "support@byarnav.com",
+   "founder": {
+    "@id": "https://byarnav.com/#arnav"
+   },
+   "sameAs": [
+    "https://github.com/byarnav",
+    "https://x.com/byarnavapps",
+    "https://www.youtube.com/@by-arnav",
+    "https://www.linkedin.com/in/byarnavapps/",
+    "https://iosdev.space/@byarnav"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://byarnav.com/#arnav",
+   "name": "Arnav Attri",
+   "alternateName": "Arnav",
+   "url": "https://byarnav.com/"
+  },
+  {
    "@type": "SoftwareApplication",
    "@id": "https://deckpost.byarnav.com/#app",
    "name": "DeckPost: PDF to Images",
    "alternateName": "DeckPost",
-   "operatingSystem": "macOS 14 or later",
+   "softwareVersion": "1.0.0",
+   "operatingSystem": "macOS 14 or later (Apple Silicon and Intel)",
    "applicationCategory": "DesignApplication",
    "description": "A Mac app that turns PDF pages into JPG, PNG, HEIC or TIFF images, and PDF slide decks into branded Instagram carousels and Stories. Also makes long images and grid sheets, extracts pictures, crops, trims and splits pages. Works offline; no account, no data collected.",
    "url": "https://deckpost.byarnav.com/",
@@ -44,7 +75,13 @@
     "https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12"
    ],
    "image": "https://deckpost.byarnav.com/assets/app-icon.png",
-   "screenshot": "https://deckpost.byarnav.com/assets/shots/og.png",
+   "screenshot": [
+    "https://deckpost.byarnav.com/assets/shots/og.png",
+    "https://deckpost.byarnav.com/assets/home/window.webp",
+    "https://deckpost.byarnav.com/assets/home/demo.webp",
+    "https://deckpost.byarnav.com/assets/guides/picker-jpg.webp",
+    "https://deckpost.byarnav.com/assets/guides/brands-window.webp"
+   ],
    "featureList": [
     "PDF to JPG, PNG, HEIC and TIFF at 150, 300 or 600 DPI",
     "Pick pages or page ranges",
@@ -66,16 +103,20 @@
     "availability": "https://schema.org/InStock"
    },
    "author": {
-    "@type": "Person",
-    "name": "Arnav",
-    "url": "https://byarnav.com"
+    "@id": "https://byarnav.com/#arnav"
+   },
+   "publisher": {
+    "@id": "https://byarnav.com/#organization"
    }
   },
   {
    "@type": "WebSite",
    "@id": "https://deckpost.byarnav.com/#site",
    "name": "DeckPost",
-   "url": "https://deckpost.byarnav.com/"
+   "url": "https://deckpost.byarnav.com/",
+   "publisher": {
+    "@id": "https://byarnav.com/#organization"
+   }
   }
  ]
 }
@@ -156,8 +197,8 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="product"><img src="assets/app-icon.png" alt="" width="28" height="28">DeckPost for Mac</p>
-      <h1 id="hero-title">Turn PDF decks into <span class="keep">Instagram carousels.</span> <span class="quiet">In seconds.</span></h1>
-      <p class="lead">Branded and ready to post. Right on your Mac.</p>
+      <h1 id="hero-title">PDF to images &amp; <span class="keep">Instagram carousels.</span> <span class="quiet">Right on your Mac.</span></h1>
+      <p class="lead">Export PDF pages to JPG, PNG, HEIC or TIFF, or turn slide decks into branded carousels. Offline, no upload.</p>
       <div class="hero-links">
       <a class="badge" href="https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12"><picture><source srcset="assets/badges/mac-app-store-white.svg" media="(prefers-color-scheme: dark)"><img src="assets/badges/mac-app-store-black.svg" alt="Download on the Mac App Store" width="195" height="50"></picture></a>
       </div>
@@ -316,7 +357,7 @@
 
   <section class="band" aria-labelledby="more-h">
     <h2 id="more-h">More than <span>carousels.</span></h2>
-    <p class="lead">PDF to JPG, PNG, HEIC or TIFF. Every other PDF-to-image job, done properly.</p>
+    <p class="lead">Convert all PDF pages to JPG, PNG, HEIC or TIFF at 150, 300 or 600 DPI. Batch convert offline on your Mac.</p>
     <div class="demo" id="demo">
       <div class="mac ">
         <img class="mac-shot" src="assets/mac/macbook-desktop.webp" alt="" width="1930" height="1270" loading="lazy">
@@ -351,11 +392,11 @@
       </article>
       <article class="tile tile-price" id="price">
         <h3><strong>$4.99.</strong> Once.</h3>
-        <p>No subscription. No watermark. macOS&nbsp;14 or later.</p>
+        <p>No subscription. No watermark. macOS&nbsp;14+ (Apple&nbsp;Silicon &amp; Intel).</p>
         <a class="badge" href="https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12"><img src="assets/badges/mac-app-store-white.svg" alt="Download on the Mac App Store" width="195" height="50" loading="lazy"></a>
       </article>
     </div>
-    <p class="also">Also: extract pictures, crop, trim, split spreads, batch convert and Apple&nbsp;Shortcuts.</p>
+    <p class="also">Also: page picker, batch convert many PDFs, transparent PNG, extract pictures, crop, trim margins, split spreads, Finder Quick Action and Apple&nbsp;Shortcuts.</p>
   </section>
 
   <section class="band soft" id="faq" aria-labelledby="faq-h">

@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Preview Only Exports One Page? Export All PDF Pages as Images on Mac | DeckPost</title>
+<title>Preview Only Exports One Page? Export All Pages | DeckPost</title>
 <meta name="description" content="Mac Preview exports one PDF page at a time. Here are the free ways (Shortcuts, Automator) and the one-click way to export every page as JPG or PNG.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://deckpost.byarnav.com/preview-export-all-pages/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DeckPost">
 <meta property="og:url" content="https://deckpost.byarnav.com/preview-export-all-pages/">
-<meta property="og:title" content="Preview Only Exports One Page? Export All PDF Pages as Images on Mac | DeckPost">
+<meta property="og:title" content="Preview Only Exports One Page? Export All Pages | DeckPost">
 <meta property="og:description" content="Mac Preview exports one PDF page at a time. Here are the free ways (Shortcuts, Automator) and the one-click way to export every page as JPG or PNG.">
 <meta property="og:image" content="https://deckpost.byarnav.com/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three Instagram carousel slides made from a PDF deck with DeckPost on Mac">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Preview Only Exports One Page? Export All Pages | DeckPost">
+<meta name="twitter:description" content="Mac Preview exports one PDF page at a time. Here are the free ways (Shortcuts, Automator) and the one-click way to export every page as JPG or PNG.">
+<meta name="twitter:image" content="https://deckpost.byarnav.com/assets/shots/og.png">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/home.css?v=11">
@@ -24,6 +28,36 @@
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://byarnav.com/#organization",
+   "name": "byArnav",
+   "url": "https://byarnav.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://byarnav.com/logo.png",
+    "width": 512,
+    "height": 512
+   },
+   "email": "support@byarnav.com",
+   "founder": {
+    "@id": "https://byarnav.com/#arnav"
+   },
+   "sameAs": [
+    "https://github.com/byarnav",
+    "https://x.com/byarnavapps",
+    "https://www.youtube.com/@by-arnav",
+    "https://www.linkedin.com/in/byarnavapps/",
+    "https://iosdev.space/@byarnav"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://byarnav.com/#arnav",
+   "name": "Arnav Attri",
+   "alternateName": "Arnav",
+   "url": "https://byarnav.com/"
+  },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
@@ -51,22 +85,23 @@
    "mainEntityOfPage": "https://deckpost.byarnav.com/preview-export-all-pages/",
    "image": "https://deckpost.byarnav.com/assets/shots/og.png",
    "author": {
-    "@type": "Person",
-    "name": "Arnav",
-    "url": "https://byarnav.com"
+    "@id": "https://byarnav.com/#arnav"
    },
    "publisher": {
-    "@type": "Person",
-    "name": "Arnav",
-    "url": "https://byarnav.com"
+    "@id": "https://byarnav.com/#organization"
    },
    "about": {
     "@type": "SoftwareApplication",
     "@id": "https://deckpost.byarnav.com/#app",
     "name": "DeckPost: PDF to Images",
-    "operatingSystem": "macOS 14 or later",
+    "alternateName": "DeckPost",
+    "softwareVersion": "1.0.0",
+    "operatingSystem": "macOS 14 or later (Apple Silicon and Intel)",
     "applicationCategory": "DesignApplication",
     "downloadUrl": "https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12",
+    "publisher": {
+     "@id": "https://byarnav.com/#organization"
+    },
     "offers": {
      "@type": "Offer",
      "price": "4.99",

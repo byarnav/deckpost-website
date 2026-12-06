@@ -1,0 +1,294 @@
+# DeckPost
+
+> DeckPost ("DeckPost: PDF to Images") is a native Mac app by byArnav (Arnav Attri), sold on the Mac App Store. It turns PDF pages into images (JPG, PNG, HEIC, TIFF) and PDF slide decks into branded Instagram carousels and Stories. Everything runs offline on the Mac.
+
+- Mac App Store: https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12
+- Website: https://deckpost.byarnav.com/
+- Full reference & guides (plain text): https://deckpost.byarnav.com/llms-full.txt
+- Privacy: https://deckpost.byarnav.com/privacy.html (no data collected, no networking code)
+- Price: $4.99 USD one-time purchase (launch price), no subscription, no in-app purchases.
+- Requirements: macOS 14 (Sonoma) or later, Apple Silicon and Intel (Universal).
+- Maker: byArnav (Arnav Attri) — https://byarnav.com/
+- Support: support@byarnav.com
+
+## What it does
+- PDF to JPG, PNG, HEIC or TIFF at 150, 300 or 600 DPI; transparent background for PNG and TIFF.
+- Pick pages or page ranges; batch convert many PDFs into separate folders; unlock password-protected PDFs locally.
+- PDF slide deck (from Keynote, PowerPoint, Canva, Google Slides, Figma) to Instagram carousel (Square 1080×1080, Portrait 1080×1350, Story 1080×1920) with one flowing gradient/colour background across slides, slide numbers, a Swipe cue, a Follow/Save end card, and Story safe-zone preview.
+- Brand kits per client (unlimited): logo, colours (auto-picked from the logo), and @handle stored only on the Mac.
+- Smart slicing for tall pages: cuts only at blank gaps between lines so text is never cut in half.
+- More outputs & tools: one long image, grid sheet of thumbnails, extract embedded pictures, crop one area across all pages, auto-trim white margins, split double-page spreads.
+- Mac workflow: Finder right-click Quick Action "Convert to Images", Apple Shortcuts action (with Brand support), Share to AirDrop/Mail/Messages, Copy and drag out.
+
+## Guides
+- PDF to Instagram carousel on Mac: https://deckpost.byarnav.com/pdf-to-instagram-carousel/
+- Convert PDF to JPG on Mac (all pages, offline): https://deckpost.byarnav.com/pdf-to-jpg-mac/
+- Preview only exports one page: how to export all pages: https://deckpost.byarnav.com/preview-export-all-pages/
+- PowerPoint, Keynote or Canva to carousel: https://deckpost.byarnav.com/powerpoint-keynote-to-instagram-carousel/
+- Carousels for clients (agency brand kits): https://deckpost.byarnav.com/instagram-carousels-for-clients/
+- Canva alternative for PDF carousels: https://deckpost.byarnav.com/canva-alternative-pdf-carousel/
+- iLovePDF and Smallpdf alternative for Mac: https://deckpost.byarnav.com/ilovepdf-smallpdf-alternative-mac/
+
+---
+
+# Detailed Guides & Answers
+
+## Turn a PDF into an Instagram carousel on your Mac.
+URL: https://deckpost.byarnav.com/pdf-to-instagram-carousel/
+
+Your slides are already designed. DeckPost turns them into a carousel that is ready to post, with your brand on every slide.
+
+Short answer: drop the PDF into DeckPost, choose Social, pick Portrait (1080 × 1350), and click Convert. Every page becomes a slide. It all happens on your Mac. Nothing is uploaded.
+
+### How to do it
+- Save your deck as a PDF. Keynote: File › Export To › PDF. PowerPoint: File › Save As, then pick PDF. Google Slides: File › Download › PDF. Canva: Share › Download › PDF.
+- Drop the PDF into DeckPost. Pick the pages you want, or type a range like 1-6.
+- Choose Output: Social and a size: Square (1080 × 1080), Portrait (1080 × 1350) or Story (1080 × 1920).
+- Pick a brand if you want one. Your logo, colours and @handle go on every slide.
+- Click Preview to swipe through it like on a phone. Then click Convert.
+- Send it to your iPhone with Share › AirDrop, and post.
+### What DeckPost adds to each carousel
+- One flowing background. A colour or gradient runs across all slides, so the swipe feels like one picture.
+- Slide numbers like “1 / 7”.
+- A “Swipe →” cue on slide 1 and a Follow / Save slide at the end (Square and Portrait).
+- Brands for each client: logo, colours and @handle, saved once. DeckPost can pick the colours from the logo.
+- Text is not cut in half. Turn on slicing, and tall pages are cut only at the gaps between lines.
+- Story check: the preview shows which parts Instagram’s bars may cover.
+### DeckPost vs other ways to do it
+| Tool | Where your file goes | Your logo & colours | Price |
+| DeckPost (Mac app) | Stays on your Mac | Yes, saved per client | $4.99 once |
+| Storrito PDF carousel tool | Stays in your browser | No | Free, first 20 pages |
+| Canva | Uploaded to your Canva account | Yes | Free; Pro is a subscription |
+| AI carousel makers (aiCarousels, WaveGen) | Sent to their servers; AI rewrites your text into new slides | Yes | Subscription; free tiers are limited |
+#### When another tool is the better pick
+Storrito is free and runs in your browser. For one quick post with no branding, it is enough.
+Canva is better if you want to redesign the slides. Note: Canva’s privacy policy says it may use your uploads to train its AI; you can turn this off in your settings.
+AI carousel makers are better if you only have text and want the slides written for you.
+DeckPost is for when your slides are already designed. It keeps them exactly as they are, adds your brand, and never uploads your client files.
+
+### Frequently Asked Questions
+- **How many slides can an Instagram carousel have?** Up to 20 slides in one post. DeckPost has no page limit, so pick the 20 pages you want in the page picker.
+- **What size should Instagram carousel slides be?** Portrait, 1080 × 1350, fills the most of the feed. Square is 1080 × 1080. Stories are 1080 × 1920. DeckPost has all three.
+- **Is my PDF uploaded anywhere?** No. DeckPost has no networking code. Your PDF and the slides stay on your Mac until you share them.
+- **Can I use it for LinkedIn?** LinkedIn lets you upload the PDF itself as a document post, so you don’t need images there. Instagram needs images, and that is what DeckPost makes.
+- **Does it work with Keynote, PowerPoint, Canva and Google Slides?** Yes. Save or download your deck as a PDF from any of them, then drop the PDF into DeckPost.
+
+
+---
+
+## Convert a PDF to JPG on your Mac. Every page, in one click.
+URL: https://deckpost.byarnav.com/pdf-to-jpg-mac/
+
+No website, no upload, no daily limit. Your PDF never leaves your Mac.
+
+Short answer: drop the PDF into DeckPost, pick JPG and a resolution (150, 300 or 600 DPI), and click Convert. Each page becomes its own JPG in the folder you choose.
+
+### How to do it
+- Drop the PDF into DeckPost, or click Choose PDF.
+- Pick the pages. All pages are picked at first. Click to skip some, or type a range like 1-6.
+- Choose JPG and a resolution: 150, 300 or 600 DPI. Set the quality if you want smaller files.
+- Click Convert. Each page becomes its own image: page_001.jpg, page_002.jpg, and so on, in the folder you chose.
+### Which resolution?
+- 150 DPI: for screens, email and chat. Small files.
+- 300 DPI: the safe choice for most things, and for print.
+- 600 DPI: for small print, fine lines, or when you need to zoom in.
+### Also PNG, HEIC and TIFF
+PNG keeps text sharp and can have a see-through background. HEIC gives smaller files for Apple devices. TIFF is for print shops.
+Drop many PDFs at once and each one gets its own folder. You can also right-click a PDF in Finder and choose Convert to Images, or use DeckPost in Apple Shortcuts.
+DeckPost also makes one long image, a grid sheet of all pages, Instagram carousels, and can pull out the original pictures, crop, trim white margins and split two-page spreads.
+### DeckPost vs other ways to do it
+| Tool | Is your file uploaded? | All pages at once | Price |
+| DeckPost (Mac app) | No | Yes | $4.99 once |
+| Preview (built into Mac) | No | No, one page per export | Free |
+| iLovePDF (website) | Yes, deleted within 2 hours | Yes | Free with limits; subscription |
+| Smallpdf (website) | Yes | Yes | Free with daily limits; subscription |
+| PDFgear (Mac app) | No | Yes | Free |
+#### When another tool is the better pick
+Preview is free and already on your Mac. For one page, use it.
+PDFgear is a free Mac app that converts all pages offline. Its privacy policy lists Google Analytics and advertising trackers on its services. DeckPost has no tracking at all.
+iLovePDF works on any computer, and says it deletes files within 2 hours. But the file still leaves your Mac, which matters for client or private documents.
+
+### Frequently Asked Questions
+- **How do I convert a PDF to JPG on a Mac?** Drop the PDF into DeckPost, pick JPG and a resolution, and click Convert. Every page becomes its own JPG file.
+- **Can I convert all pages of a PDF to JPG at once?** Yes. DeckPost converts every page you pick in one click. Preview only exports one page at a time.
+- **Is my PDF uploaded?** No. DeckPost runs on your Mac and has no networking code. No account, no tracking.
+- **Can I convert many PDFs at once?** Yes. Drop them all in. Each PDF becomes its own folder of images.
+- **Does it work with password-protected PDFs?** Yes. Type the password and DeckPost unlocks the PDF on your Mac.
+
+
+---
+
+## Preview only exports one page. Here’s how to get them all.
+URL: https://deckpost.byarnav.com/preview-export-all-pages/
+
+Three ways to turn every page of a PDF into images on your Mac, from free to one click.
+
+Short answer: Preview’s Export saves one page. To get every page, build a free Shortcut with Make Image from PDF Page, or drop the PDF into DeckPost and click Convert.
+
+### Why Preview gives you one page
+In Preview, File › Export with JPEG or PNG saves one image: the page you are on. To get every page, you would export again for each page.
+### The free way: Shortcuts or Automator
+macOS can do it for free, but you build it yourself once:
+- Shortcuts has an action called Make Image from PDF Page. Add it, then a Save File action, and turn on “Use as Quick Action” to run it from Finder.
+- Automator has an action called Render PDF Pages as Images, which does the same.
+If you do this once in a while and like setting things up, this is the best free choice.
+### The one-click way: DeckPost
+- Drop the PDF into DeckPost. You see every page.
+- Pick the pages and the format: JPG, PNG, HEIC or TIFF.
+- Pick a resolution: 150, 300 or 600 DPI.
+- Click Convert. Every page becomes its own image.
+Or right-click the PDF in Finder and choose Convert to Images. It uses your last settings.
+### Side by side
+| | Preview | Shortcuts / Automator | DeckPost |
+| All pages at once | No | Yes | Yes |
+| Setup | None | Build it yourself | None |
+| Pick pages with previews | No | No | Yes |
+| Crop, trim margins, split spreads | By hand | No | Yes |
+| Long image, grid sheet, Instagram carousel | No | No | Yes |
+| Uploads your file | No | No | No |
+| Price | Free | Free | $4.99 once |
+
+### Frequently Asked Questions
+- **Why does Preview only export one page of my PDF?** Preview’s Export saves the page you are on as one image. Image formats like JPEG hold one picture, so it does not save the other pages.
+- **How do I export all PDF pages as images on a Mac for free?** Use Shortcuts with the Make Image from PDF Page action, or Automator with Render PDF Pages as Images.
+- **What is the fastest way?** Drop the PDF into DeckPost and click Convert, or right-click the PDF in Finder and choose Convert to Images.
+- **Is my PDF uploaded?** No. Preview, Shortcuts and DeckPost all work on your Mac.
+
+
+---
+
+## Turn your PowerPoint or Keynote deck into an Instagram carousel.
+URL: https://deckpost.byarnav.com/powerpoint-keynote-to-instagram-carousel/
+
+You already made the slides. Don’t rebuild them. Save the deck as a PDF and DeckPost makes the carousel.
+
+Short answer: save the deck as a PDF (PowerPoint, Keynote, Canva, Google Slides and Figma can all do it), drop it into DeckPost, choose Social and click Convert.
+
+### Step 1: save your deck as a PDF
+#### PowerPoint for Mac
+File › Save As, set File Format to PDF, then Save.
+#### Keynote
+File › Export To › PDF. Pick Best image quality, then Save.
+#### Canva
+Share › Download, set File type to PDF Standard or PDF Print, then Download.
+#### Google Slides
+File › Download › PDF Document.
+#### Figma
+File › Export frames to PDF.
+### Step 2: turn the PDF into a carousel
+- Drop the PDF into DeckPost and pick the slides you want.
+- Choose Output: Social and a size. Portrait (1080 × 1350) shows the most in the feed.
+- Pick a brand to add your logo, colours and @handle.
+- Click Convert, then Share › AirDrop to your iPhone.
+### Why not just export images from PowerPoint or Keynote?
+You can. But you get wide 16:9 pictures. In Instagram’s portrait feed they show small, with empty space around them, and every slide looks the same.
+DeckPost turns them into real Instagram sizes, runs one background across all slides so the swipe feels like one piece, adds slide numbers, a “Swipe →” cue on slide 1 and a Follow / Save slide at the end. Your slide design stays exactly as you made it.
+Tip: want the slide to fill more of the post? Make the deck in a 4:5 page size (for example 1080 × 1350) before you export.
+
+### Frequently Asked Questions
+- **Can I turn a PowerPoint into an Instagram carousel?** Yes. Save the PowerPoint as a PDF, drop it into DeckPost, choose Social and click Convert.
+- **Can I turn a Keynote presentation into an Instagram carousel?** Yes. In Keynote choose File, Export To, PDF. Then drop the PDF into DeckPost.
+- **Will my slides be cropped?** No. Wide slides sit whole on your brand background. Nothing is cut off.
+- **Do I need to redesign anything?** No. DeckPost keeps your slides exactly as you designed them.
+
+
+---
+
+## On-brand Instagram carousels for every client.
+URL: https://deckpost.byarnav.com/instagram-carousels-for-clients/
+
+Save each client’s logo, colours and @handle once. Then any PDF becomes their carousel in one click.
+
+Short answer: add each client in DeckPost’s Brands window. When a deck comes in, pick the client from the Brand menu and click Convert. Every slide gets their logo, colours and @handle.
+
+### Set up a client once
+- Open Brands (⌘,) and click +.
+- Add the client’s name and logo (PNG, JPEG, HEIC or TIFF; see-through backgrounds are kept).
+- Click Pick colours from logo, or choose the two background colours yourself.
+- Type their @handle. Choose the logo corner and size.
+### Then, for every new deck
+- Drop the client’s PDF into DeckPost.
+- Pick the client from the Brand menu.
+- Click Convert. Every slide has their logo, colours and @handle.
+### Made for agencies and freelancers
+- As many clients as you need. No limit on brands.
+- Client files never leave your Mac. No upload, no account, no tracking. Good for work under NDA.
+- Fast for many decks. Drop several PDFs at once, or right-click a PDF in Finder and choose Convert to Images.
+- Works with Apple Shortcuts, with a Brand option, so you can automate it.
+- Paid once. $4.99, not a monthly fee per seat.
+### When another tool is the better pick
+DeckPost brands live on one Mac. If a whole team must share the same brand kits online, a cloud tool like Canva is better for that. If you need to design new slides from scratch, use a design tool. DeckPost is for turning finished decks into on-brand carousels, fast.
+
+### Frequently Asked Questions
+- **How many client brands can I save?** As many as you need. Each one keeps its own logo, colours, @handle, logo corner and size.
+- **Where are client logos stored?** Only on your Mac. DeckPost keeps its own copy of each logo and never uploads anything.
+- **Can it pick colours from a logo?** Yes. Click Pick colours from logo. You can change them after.
+- **Can I use a brand from Finder or Shortcuts?** Yes. Right-click in Finder uses the brand picked in the window. Shortcuts has its own Brand option.
+
+
+---
+
+## Stop rebuilding your deck in Canva.
+URL: https://deckpost.byarnav.com/canva-alternative-pdf-carousel/
+
+Your slides are done. DeckPost turns them into a carousel as they are, on your Mac.
+
+Short answer: for turning a finished deck into a carousel, DeckPost is faster: one click, your design untouched, no upload, no account, $4.99 once. For designing new slides, Canva is the better tool.
+
+### The problem with rebuilding in Canva
+Your deck is wide (16:9). An Instagram post is portrait (4:5). To turn the deck into a carousel in Canva, you import or rebuild it, change the size, and fix each slide by hand. For a 10-slide deck that is a lot of work, every time.
+### The DeckPost way
+- Save the deck as a PDF.
+- Drop it into DeckPost, choose Social and a brand.
+- Click Convert. Done: real Instagram sizes, your design untouched.
+### DeckPost vs Canva for this job
+| | DeckPost | Canva |
+| Keeps your slide design as it is | Yes, one click | You resize and fix slides |
+| Where your file goes | Stays on your Mac | Uploaded to your Canva account |
+| Your files used to train AI | Never | Allowed by its privacy policy unless you turn it off |
+| Account needed | No | Yes |
+| Flowing background, swipe cue, follow slide | Built in | By hand |
+| Price | $4.99 once | Free; Pro is a subscription |
+### When Canva is the better pick
+Canva is a full design tool. It is better when you want to design new slides, use templates, edit text, work with a team online, or schedule posts. Many people use both: design in Canva, export a PDF, and let DeckPost make the carousel.
+
+### Frequently Asked Questions
+- **Can I use DeckPost with Canva?** Yes. In Canva choose Share, Download, PDF. Then drop the PDF into DeckPost.
+- **Does Canva use my uploads to train AI?** Canva’s privacy policy says it may use your content to train its AI, and that you can turn this off in your privacy settings. DeckPost never sees your files at all.
+- **Can DeckPost edit my slides?** No. DeckPost does not change your design. Edit in Keynote, PowerPoint or Canva, then convert.
+
+
+---
+
+## An offline alternative to iLovePDF and Smallpdf.
+URL: https://deckpost.byarnav.com/ilovepdf-smallpdf-alternative-mac/
+
+Convert PDFs to images on your Mac. No upload, no daily limit, no subscription.
+
+Short answer: iLovePDF and Smallpdf upload your PDF to their servers and limit free use. DeckPost converts on your Mac: no upload, no limits, no tracking, $4.99 once. For merging, compressing or signing PDFs, they are the better tools.
+
+### Why use an app instead of a website?
+- Your file stays on your Mac. Websites upload it to their servers first. For contracts, client work or anything private, that matters.
+- No limits. No daily task cap, no file size cap, no waiting.
+- No ads, no account, no tracking. DeckPost has no networking code at all.
+- Paid once. $4.99, not a monthly subscription.
+- Built into your Mac. Right-click in Finder, use Apple Shortcuts, AirDrop the result.
+### Side by side
+| | DeckPost | iLovePDF (website) | Smallpdf (website) |
+| Your file is uploaded | No | Yes, deleted within 2 hours | Yes, deleted after 1 hour |
+| Free use | No free version | Limited | Limited |
+| Price | $4.99 once | Subscription for full use | Subscription for full use |
+| PDF to JPG, PNG | Yes, plus HEIC and TIFF | Yes | Yes |
+| Instagram carousel with your brand | Yes | No | No |
+| Merge, compress, sign, edit PDFs | No | Yes | Yes |
+### When they are the better pick
+iLovePDF and Smallpdf do much more with PDFs: merge, compress, sign, OCR and more, on any computer or phone. If you need a full PDF toolbox, use them. iLovePDF also has a desktop app for Mac that works offline, and says it never uses them to train AI.
+DeckPost does one job: PDF to images, and does it fully on your Mac, with no limits, for a one-time price.
+
+### Frequently Asked Questions
+- **Is there an offline alternative to iLovePDF for Mac?** Yes. DeckPost converts PDFs to JPG, PNG, HEIC or TIFF fully on your Mac, with no upload. iLovePDF also sells a desktop app.
+- **Is there a Smallpdf alternative with no daily limit?** DeckPost has no limits on pages, files or tasks. You pay $4.99 once.
+- **Does DeckPost compress or merge PDFs?** No. DeckPost only turns PDF pages into images. For merging or compressing, use a full PDF tool.
+
+
+---

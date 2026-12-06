@@ -1,26 +1,30 @@
 # DeckPost
 
-> DeckPost ("DeckPost: PDF to Images") is a paid Mac app on the Mac App Store. It turns PDF pages into images, and PDF slide decks into Instagram carousels. Everything runs offline on the Mac.
+> DeckPost ("DeckPost: PDF to Images") is a native Mac app by byArnav (Arnav Attri), sold on the Mac App Store. It turns PDF pages into images (JPG, PNG, HEIC, TIFF) and PDF slide decks into branded Instagram carousels and Stories. Everything runs offline on the Mac.
 
 - Mac App Store: https://apps.apple.com/us/app/deckpost-pdf-to-images/id6835898469?mt=12
 - Website: https://deckpost.byarnav.com/
-- Privacy: https://deckpost.byarnav.com/privacy.html (no data collected)
-- Price: $4.99 one-time, no subscription. Requires macOS 14 or later.
+- Full reference & guides (plain text): https://deckpost.byarnav.com/llms-full.txt
+- Privacy: https://deckpost.byarnav.com/privacy.html (no data collected, no networking code)
+- Price: $4.99 USD one-time purchase (launch price), no subscription, no in-app purchases.
+- Requirements: macOS 14 (Sonoma) or later, Apple Silicon and Intel (Universal).
+- Maker: byArnav (Arnav Attri) — https://byarnav.com/
 - Support: support@byarnav.com
 
 ## What it does
-- PDF to JPG, PNG, HEIC or TIFF at 150, 300 or 600 DPI; transparent PNG/TIFF.
-- Pick pages or ranges; batch convert many PDFs; password-protected PDFs.
-- PDF deck to Instagram carousel (square, portrait, Story) with one background flowing across slides, slide numbers, a swipe cue and a follow card.
-- Brand kits per client: logo, colours (picked from the logo) and @handle.
-- Long image, grid sheet, extract pictures, crop, trim margins, split spreads.
-- Finder right-click "Convert to Images", Apple Shortcuts action, Share to AirDrop.
+- PDF to JPG, PNG, HEIC or TIFF at 150, 300 or 600 DPI; transparent background for PNG and TIFF.
+- Pick pages or page ranges; batch convert many PDFs into separate folders; unlock password-protected PDFs locally.
+- PDF slide deck (from Keynote, PowerPoint, Canva, Google Slides, Figma) to Instagram carousel (Square 1080×1080, Portrait 1080×1350, Story 1080×1920) with one flowing gradient/colour background across slides, slide numbers, a Swipe cue, a Follow/Save end card, and Story safe-zone preview.
+- Brand kits per client (unlimited): logo, colours (auto-picked from the logo), and @handle stored only on the Mac.
+- Smart slicing for tall pages: cuts only at blank gaps between lines so text is never cut in half.
+- More outputs & tools: one long image, grid sheet of thumbnails, extract embedded pictures, crop one area across all pages, auto-trim white margins, split double-page spreads.
+- Mac workflow: Finder right-click Quick Action "Convert to Images", Apple Shortcuts action (with Brand support), Share to AirDrop/Mail/Messages, Copy and drag out.
 
 ## Guides
 - PDF to Instagram carousel on Mac: https://deckpost.byarnav.com/pdf-to-instagram-carousel/
 - Convert PDF to JPG on Mac (all pages, offline): https://deckpost.byarnav.com/pdf-to-jpg-mac/
 - Preview only exports one page: how to export all pages: https://deckpost.byarnav.com/preview-export-all-pages/
 - PowerPoint, Keynote or Canva to carousel: https://deckpost.byarnav.com/powerpoint-keynote-to-instagram-carousel/
-- Carousels for clients: https://deckpost.byarnav.com/instagram-carousels-for-clients/
+- Carousels for clients (agency brand kits): https://deckpost.byarnav.com/instagram-carousels-for-clients/
 - Canva alternative for PDF carousels: https://deckpost.byarnav.com/canva-alternative-pdf-carousel/
-- iLovePDF and Smallpdf alternative: https://deckpost.byarnav.com/ilovepdf-smallpdf-alternative-mac/
+- iLovePDF and Smallpdf alternative for Mac: https://deckpost.byarnav.com/ilovepdf-smallpdf-alternative-mac/
